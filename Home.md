@@ -1,4 +1,4 @@
-Welcome to the MitzvahApp wiki!
+Welcome to the HelpApp wiki!
 
 [LOGO HERE] - SOON
 

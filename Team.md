@@ -1,6 +1,5 @@
 ### **Our team members:**
-* Chen Bachar.
-* Matan Shlomi.| huhu
-* Matan Frank.
-* Guy Cohen.
 
+| # | Name | Github-user |
+|---|---------------------|---------|
+|1|Chen Bachar|[chenbachar][https://github.com/chenbachar/]|

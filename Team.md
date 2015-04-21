@@ -15,7 +15,7 @@
 2. We want our product to help the society, and to help the people in-need.
 
 
-# **Team communication:**
+# ![Communication](https://cloud.githubusercontent.com/assets/11423600/7263068/22d84c80-e887-11e4-89d0-4ed227031dcc.png)
 
 * E-mail
 * Phones

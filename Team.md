@@ -8,13 +8,13 @@
 |4|Matan Frank|[matanfrank](https://github.com/matanfrank/)|
 
 
-### **Team motivation :**
+### **Team motivation:**
 
 1. We have got a high motivation to publish and produce a high quality product.
 2. We want our product to help the society, and to help the people in-need.
 
 
-### **Team communication :**
+### **Team communication:**
 
 * E-mail
 * Phones
@@ -22,3 +22,9 @@
 * Gitter chat
 * Weekly meetings
 * WhatsApp group
+
+## **Client:**
+Soon
+
+## **Sponsors:**
+Soon

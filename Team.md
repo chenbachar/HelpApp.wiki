@@ -14,7 +14,7 @@
 2. We want our product to help the society, and to help the people in-need.
 
 
-### **Team communication:**
+# **Team communication:**
 
 * E-mail
 * Phones

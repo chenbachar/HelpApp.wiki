@@ -2,7 +2,7 @@
 
 ### **Schedule**
 
-|Date|	Assignment|
+|Date|Assignment|
 |--------|------------|
 |18.3.15|Idea|
 |24.4.15|Initiation|

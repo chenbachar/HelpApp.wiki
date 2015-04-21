@@ -21,3 +21,4 @@
 * Skype
 * Gitter chat
 * Weekly meetings
+* WhatsApp group

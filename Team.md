@@ -12,3 +12,12 @@
 
 1. We have got a high motivation to publish and produce a high quality product.
 2. We want our product to help the society, and to help the people in-need.
+
+
+### **Team communication :**
+
+* E-mail
+* Phones
+* Skype
+* Gitter chat
+* Weekly meetings

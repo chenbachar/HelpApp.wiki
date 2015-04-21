@@ -1,4 +1,4 @@
-### **Our team members:**
+# **Our team members:**
 
 | # | Name | Github-user |
 |---|---------------------|---------|
@@ -8,7 +8,7 @@
 |4|Matan Frank|[matanfrank](https://github.com/matanfrank/)|
 
 
-### **Team motivation:**
+# **Team motivation:**
 
 1. We have got a high motivation to publish and produce a high quality product.
 2. We want our product to help the society, and to help the people in-need.
@@ -23,8 +23,8 @@
 * Weekly meetings
 * WhatsApp group
 
-## **Client:**
+# **Client:**
 Soon
 
-## **Sponsors:**
+# **Sponsors:**
 Soon

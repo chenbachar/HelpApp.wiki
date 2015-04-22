@@ -4,7 +4,7 @@
 ![](https://cloud.githubusercontent.com/assets/11423600/7126202/161dc4f4-e240-11e4-8738-4bb2398c49e2.png)
 
 Our Product:
-HelpApp is an inter-active web application that connects between volunteers and people in need (mostly physical help).
+HelpApp is an inter-active web application that connects between volunteers and people in need.
 This application is built as part of a 'Software Engineering' course in [JCE – Jerusalem College of Engineering (Azrieli)]( https://github.com/jce-il/se-class/wiki).
 Today, there are serval volunteering organizations that works in a certain hours and specific days.
 HelpApp come to fix exactly that, our product got an enormous advantage of working 24/7, and it's free-to-use and available for everyone. 

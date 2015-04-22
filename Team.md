@@ -1,5 +1,4 @@
-# **Our team members:**
-
+# ![Team](https://cloud.githubusercontent.com/assets/11423600/7278136/49a557c8-e91c-11e4-9050-ced0da185acf.jpg)
 | # | Name | Github-user |
 |---|---------------------|---------|
 |1|Chen Bachar|[chenbachar](https://github.com/chenbachar/)|

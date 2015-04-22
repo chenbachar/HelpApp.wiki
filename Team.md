@@ -8,9 +8,7 @@
 |4|Matan Frank|[matanfrank](https://github.com/matanfrank/)|
 
 
-
-# **Team motivation:**
-
+# ![Team motivation](https://cloud.githubusercontent.com/assets/11423600/7278060/f4b6b0ea-e91b-11e4-853e-d42fd9e33011.png)
 1. We have got a high motivation to publish and produce a high quality product.
 2. We want our product to help the society, and to help the people in-need.
 

@@ -14,7 +14,7 @@ HelpApp come to fix exactly that, our product got an enormous advantage of worki
  
 Our application is organized as a non-profit charity with a priority placed on helping the other and connecting between people. Every person who would like to volunteer will just have to register and find another person in need within a few minutes.
 
-It is also very effective in terms of time management, as it is available to use whenever you want and without restrictions, so you can plan your day as you want and volunteer when you have the time, that way you will be able to continue your day as it is and contributing to the community and making a charity.
+It is also very effective in terms of time management, as it is available to use whenever you want and without restrictions, so you can plan your day as you want and volunteer when you have the time, that way you will be able to continue your day normally and contributing to the community and making a charity.
 
 
 [HelpApp Website](http://helpapp-seproject.appspot.com/)

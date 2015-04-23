@@ -17,4 +17,21 @@ Our application is organized as a non-profit charity with a priority placed on h
 It is also very effective in terms of time management, as it is available to use whenever you want and without restrictions, so you can plan your day as you want and volunteer when you have the time, that way you will be able to continue your day normally and contributing to the community and making a charity.
 
 
-[HelpApp Website](http://helpapp-seproject.appspot.com/)
+***
+[![](https://cloud.githubusercontent.com/assets/11423600/7302674/aee44068-e9f3-11e4-923f-483d8ea872c6.PNG)](http://helpapp-seproject.appspot.com/)
+
+[![](https://cloud.githubusercontent.com/assets/11423600/7302947/bed2f4b8-e9f5-11e4-92ab-5432372defcf.PNG)](https://github.com/chenbachar/HelpApp/wiki)
+
+[![](https://cloud.githubusercontent.com/assets/11423600/7303039/5bbf172a-e9f6-11e4-9a89-90ab4200346a.PNG)](https://gitter.im/chenbachar/HelpApp-Chat)
+
+***
+### Pages:
+[Home](https://github.com/chenbachar/HelpApp/wiki)
+
+[Development](https://github.com/chenbachar/HelpApp/wiki/Development)
+
+[Inception](https://github.com/chenbachar/HelpApp/wiki/Inception)
+
+[Team](https://github.com/chenbachar/HelpApp/wiki/Team)
+
+[User-Manual](https://github.com/chenbachar/HelpApp/wiki/User-Manual)

@@ -4,7 +4,7 @@
 * We will code our server in 'python'.
 * The Database will be created using 'DataStore'.
 * And as for the UI and client-side, it have not been decided yet.
-**_Before working on our server we will have to decide how to the UI will be, therefore, we will start developing the client-side and then slowly move into the server-side._**
+* *_Before working on our server we will have to decide how to the UI will be, therefore, we will start developing the client-side and then slowly move into the server-side._**
 
 **Distribution:** Google app-engine.
 

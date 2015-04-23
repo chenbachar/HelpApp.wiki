@@ -9,7 +9,6 @@
 
 * **We will communicate during the week using Skype calls, mails, phone calls, gitter chat and conference calls**.
 
-***
 
 # ![Schedule](https://cloud.githubusercontent.com/assets/11423600/7278287/20288a68-e91d-11e4-8a8b-11c042dd6418.PNG)
 |Date|Assignment|

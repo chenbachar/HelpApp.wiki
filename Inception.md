@@ -21,8 +21,6 @@
 |-----|	Iterations|
 
 
-
-
 ### Application properties:
 
 |In|Out|
@@ -34,3 +32,12 @@
 |Location services (the use of GPS location)|
 |Mobile Application|
 |User interface|
+
+
+### Risks:
+|Risk|Solution|
+|---------------|-----------|
+|Invasion of privacy|Everyone can choose their own privacy settings|
+|Pricing – _Our application is non-profitable. Therefore, it will be hard to stay on the market._|Option to get donors and donates. Searching after sponsors and in-app advertising|
+|Advertising the product – _reaching our target audience._|Advertising in a volunteering organizations and from "Mouth-To-Ear"|
+|Lack of cooperation – _not enough volunteers._|contacting with volunteering organizations and recruiting more volunteers|

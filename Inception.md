@@ -19,3 +19,16 @@
 |30.4.15|SDS|
 |-----|	ZFR|
 |-----|	Iterations|
+
+
+### Application properties:
+
+|In|Out|
+|---------------|-----------|
+|Privacy|Pricing (The app is free-to-use)|
+
+|Unresolved|
+|---------------|
+|Location services (the use of GPS location)|
+|Mobile Application|
+|User interface|

@@ -1,11 +1,11 @@
 ## Overview 
 ***
-##### [Deployment Diagrams](https://github.com/chenbachar/HelpApp/wiki/Deployment-Diagram)
+#### [Deployment Diagrams](https://github.com/chenbachar/HelpApp/wiki/Deployment-Diagram)
 ***
-##### [CRC Cards](https://github.com/chenbachar/HelpApp/wiki/CRC-Cards)
+#### [CRC Cards](https://github.com/chenbachar/HelpApp/wiki/CRC-Cards)
 ***
-##### [Class/Object Diagrams](https://github.com/chenbachar/HelpApp/wiki/Class-Diagram)
+#### [Class/Object Diagrams](https://github.com/chenbachar/HelpApp/wiki/Class-Diagram)
 ***
-##### [Sequence Diagrams](https://github.com/chenbachar/HelpApp/wiki/Sequence-Diagrams)
+#### [Sequence Diagrams](https://github.com/chenbachar/HelpApp/wiki/Sequence-Diagrams)
 ***
-#### Persistence
+## [Persistence](https://github.com/chenbachar/HelpApp/wiki/Persistence)

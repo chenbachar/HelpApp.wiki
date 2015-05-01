@@ -20,7 +20,7 @@ As for help seeker, we tried to keep it as simple as it can be.
 You will only find 'information' (data) text box, in which you would be able to provide enough details about the request being asked.
 You would also find a phone number text box, please provide real details so that the volunteer will be able to contact you easily and quickly.
 Each request is being sent to the server and the server will find the best match from the available volunteers, matching is based on specific volunteer rate and other variables.
-**NOTE: Each request will be available for 24 hours. In case that after 24 hours the request have yet to be solved, it will be deleted from the server. Which means the request would have to be recreated.**
+**NOTE: Each request will be available for 24 hours. In case that after 24 hours the request have yet to be resolved, it will be deleted from the server. Which means the request would have to be recreated.**
 
 _**How to report bad volunteering experience:**_
 

@@ -33,7 +33,7 @@ _Description on how the data will be stored in the database._
 ***
 
 #### Risk management:
-|Risk|Severity|Description|Probability|Actions to decrease|System Reaction|
+|Risk|Severity|Description|Probability|Actions to prevent|System Reaction|
 |----|--------|-------------------|-----------|----------------------------|---------------|
 |Cannot connect to server|High|The application cannot connect to the server|Medium-Low|No action can be done, we work with google server, thus, we depend on them|Error message.|
 |Database is full|High|New volunteer tries to register, but cannot complete the registration process|Low|We will be aware of our free space in the DB beforehand. Therefore, our users won't have to worry about Data space|Error message|

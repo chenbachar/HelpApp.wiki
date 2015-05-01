@@ -27,9 +27,11 @@ _A first look into the product code, including which classes will be used, what 
 #### [Sequence Diagrams](https://github.com/chenbachar/HelpApp/wiki/Sequence-Diagrams)
 _Sequence diagram is an interaction diagram that shows how processes operate with one another and what is their order. In other words, it describes the process of requesting for help in our application._
 
-***
 #### [Persistence](https://github.com/chenbachar/HelpApp/wiki/Persistence)
 _Description on how the data will be stored in the database._
+
+***
+
 #### Risk management:
 |Risk|Severity|Description|Probability|Actions to decrease|System Reaction|
 |----|--------|-------------------|-----------|----------------------------|---------------|

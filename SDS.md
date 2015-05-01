@@ -2,13 +2,22 @@
 
 ***
 ### Diagrams:
-#### [Deployment Diagrams](https://github.com/chenbachar/HelpApp/wiki/Deployment-Diagram)
-#### [CRC Cards](https://github.com/chenbachar/HelpApp/wiki/CRC-Cards)
-#### [Class/Object Diagrams](https://github.com/chenbachar/HelpApp/wiki/Class-Diagram)
-#### [Sequence Diagrams](https://github.com/chenbachar/HelpApp/wiki/Sequence-Diagrams)
-***
-## [Persistence](https://github.com/chenbachar/HelpApp/wiki/Persistence)
 
+#### [Deployment Diagrams](https://github.com/chenbachar/HelpApp/wiki/Deployment-Diagram)
+_A diagram that describes the hardware of our product._
+
+#### [CRC Cards](https://github.com/chenbachar/HelpApp/wiki/CRC-Cards)
+_Class-responsibility-collaboration cards that was created after the 'brainstorming meeting' and will show how our product is going to be designed._
+
+#### [Class/Object Diagrams](https://github.com/chenbachar/HelpApp/wiki/Class-Diagram)
+_A first look into the product code, including which classes will be used, what are their features and attributes._
+
+#### [Sequence Diagrams](https://github.com/chenbachar/HelpApp/wiki/Sequence-Diagrams)
+_Sequence diagram is an interaction diagram that shows how processes operate with one another and what is their order. In other words, it describes the process of requesting for help in our application._
+
+***
+#### [Persistence](https://github.com/chenbachar/HelpApp/wiki/Persistence)
+_Description on how the data will be stored in the database._
 #### Risk management:
 |Risk|Severity|Description|Probability|Actions to decrease|System Reaction|
 |----|--------|-------------------|-----------|----------------------------|---------------|

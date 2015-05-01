@@ -38,3 +38,7 @@ _Description on how the data will be stored in the database._
 |System can't find volunteers|High|After help request sent, no volunteer has been found|At First: High, Later: Low|Advertising the app|Error message|
 |Request solved|Low|The request is still in the system, even tho it's irrelevant.|High|Every volunteer will have to delete the request after the work is done|After certain hours the request will be deleted automatically|
 |Hostile users|High|User with bad intentions that uses the application to reach the weak people|Low|Getting feedback from the help seeker|System deletes the hostile user|
+
+***
+#### [User Manual](https://github.com/chenbachar/HelpApp/wiki/User-Manual)
+_A technical communication document intended to give assistance to people using our system and product._

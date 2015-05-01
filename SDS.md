@@ -1,4 +1,6 @@
 ## Overview 
+_The purpose of this document is to view the architecture of our system, and the interaction between the user and the system.
+We will go over our software components and will check their use in our software product._
 
 ***
 ### Diagrams:

@@ -28,9 +28,13 @@ It is also very effective in terms of time management, as it is available to use
 ### Pages:
 [Home](https://github.com/chenbachar/HelpApp/wiki)
 
-[Development](https://github.com/chenbachar/HelpApp/wiki/Development)
-
 [Inception](https://github.com/chenbachar/HelpApp/wiki/Inception)
+
+[SRS](https://github.com/chenbachar/HelpApp/wiki/SRS)
+
+[SDS](https://github.com/chenbachar/HelpApp/wiki/SDS)
+
+[Development](https://github.com/chenbachar/HelpApp/wiki/Development)
 
 [Team](https://github.com/chenbachar/HelpApp/wiki/Team)
 

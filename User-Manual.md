@@ -1,6 +1,6 @@
 ### **User Manual**
 
-_**How to install**_
+_**How to install:**_
 
 _Our product is a web application, therefore it won't require any installation on the client side._
 

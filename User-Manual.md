@@ -14,7 +14,7 @@ _**Volunteer:**_
 As a volunteer you will have to create an account in-order to use the app.
 In the 'Volunteer' panel you would find a table that shows available volunteering options that is currently being asked for.
 You would also be able to change your status by clicking on 'Availability status' button.
-Once your status is being changed, your will turn green, which means you are now available for receiving requests from help seekers.
+Once your status is being changed, the button will turn green, which means you are now available for receiving requests from help seekers.
 Shortly after that and when a match is found, you will be able to see various of help request in your volunteering panel. There you will find a table in which you can choose to call the person who have been requested for your help.
 After choosing a request from the list, the request will be checked and won't be visible to other volunteers, so be wise to choose requests that you will be doing for sure!
 

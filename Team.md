@@ -22,9 +22,3 @@
 * Gitter chat
 * Weekly meetings
 * WhatsApp group
-
-# **Client:**
-Soon
-
-# **Sponsors:**
-Soon

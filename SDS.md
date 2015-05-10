@@ -8,7 +8,7 @@ We will go over our software components and will check their use in our software
 |2|Login (volunteer)|High|Every volunteer who posses an account, would be able to login and connect to our server (based on his personal details; username & password.|Everyone can login once they have a username and password.|
 |3|Help Request (Help seeker)|High|Every person who needs help can open a request and input contact information and case details||
 |4|'Volunteering status'|High|Every volunteer will be able to change his status whether is available for volunteering or not.|Once the volunteer status is on "Available" he will continue to receive messages until he will change his status back to "Not Available".|
-|5|Closing a request (volunteer)|Medium-Low|After volunteering process, a volunteer will have the option of closing the request - Marking it as "Closed".|If not implemented - request will stay at the database, using its free space. Moreover, the help seeker will keep getting calls even tho the request is irrelevant.|
+|5|Closing a request (volunteer)|Mid-Low|After volunteering process, a volunteer will have the option of closing the request - Marking it as "Closed".|If not implemented - request will stay at the database, using its free space. Moreover, the help seeker will keep getting calls even tho the request is irrelevant.|
 |6|Deleting a user (stop using our service)|Medium-Low|In case a volunteer would like to stop using our service, he will be able to delete his user from our database|If not implemented - there will be users in our database with no purpose.|
 
 

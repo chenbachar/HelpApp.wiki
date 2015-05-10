@@ -2,7 +2,7 @@
 
 _**How to install:**_
 
-_Our product is a web application, therefore it won't require any installation on the client side._
+Our product is a web application, therefore it won't require any installation on the client side.
 
 _**How to use:**_
 
@@ -28,7 +28,7 @@ Each request is being sent to the server and the server will find the best match
 
 _**How to report bad volunteering experience:**_
 
-If you are an help seeker and you have had bad experience with one of the volunteers, you can report him/her using the 'Report volunteer' button, eventually the volunteer's account can be deleted.
+_If you are an help seeker and you have had bad experience with one of the volunteers, you can report him/her using the 'Report volunteer' button, eventually the volunteer's account can be deleted._
 
 _**How to report a bug:**_
 

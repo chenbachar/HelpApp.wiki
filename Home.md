@@ -39,3 +39,5 @@ It is also very effective in terms of time management, as it is available to use
 [Team](https://github.com/chenbachar/HelpApp/wiki/Team)
 
 [User-Manual](https://github.com/chenbachar/HelpApp/wiki/User-Manual)
+
+[Task Board](https://huboard.com/chenbachar/HelpApp/)

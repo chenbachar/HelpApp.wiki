@@ -19,3 +19,10 @@ We believe every group has their own arguments, but it is important to overcome 
 [Task Board - Iter1 MVP](https://huboard.com/chenbachar/HelpApp#/milestones?milestone=%5B%22Iter1-MVP%22%5D)
 
 [Issues](https://github.com/chenbachar/HelpApp/issues?q=is%3Aissue+milestone%3AIter1-MVP+is%3Aclosed)
+
+## Planning next iteration - Iter3
+The next iteration will concentrate on the following:
+1. Developing the android app and making sure it notifies the user of new volunteering requests.
+2. Creating the DB models for the requests.
+3. Improving UIs and connecting them with DB models (dataStore) - Like: Creating the table of request that will be shown to volunteers, matching volunteer and request.
+

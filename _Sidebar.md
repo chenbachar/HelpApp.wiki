@@ -4,4 +4,4 @@ Quick Links
 
 [Distribution](http://helpapp-seproject.appspot.com/)
 
-[Task Board](https://huboard.com/chenbachar/HelpApp#/)
+[Task Board](https://huboard.com/chenbachar/HelpApp#/milestones)

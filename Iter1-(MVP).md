@@ -20,11 +20,12 @@ We believe every group has their own arguments, but it is important to overcome 
 
 [Issues](https://github.com/chenbachar/HelpApp/issues?q=is%3Aissue+milestone%3AIter1-MVP+is%3Aclosed)
 
-## Planning next iteration - Iter3
+## Planning next iteration - Iter2
 
 The next iteration will concentrate on the following:
 
-1. Developing the android app and making sure it notifies the user of new volunteering requests.
-2. Creating the DB models for the requests.
-3. Improving UIs and connecting them with DB models (dataStore) - Like: Creating the table of request that will be shown to volunteers, matching volunteer and request.
-
+1. Creating a connection page.
+2. Creating the DB model for the 'Users'.
+3. Improving UIs and connecting them with the DB model (dataStore).
+4. Display logged-in user info in 'Volunteer' page.
+5. Creating a new Android APP to display our distributed app.

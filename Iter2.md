@@ -7,6 +7,7 @@
 
 ## Iteration Result
 Result can be found in our distribution: [HelpAPP](http://helpapp-seproject.appspot.com/)
+
 1. Connection page - created and fully functional.
 2. Google users are now able to connect to our app using google account.
 3. UI has been improved and added some jQuery (design) features.

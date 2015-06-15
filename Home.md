@@ -25,6 +25,13 @@ It is also very effective in terms of time management, as it is available to use
 [![](https://cloud.githubusercontent.com/assets/11423600/7303039/5bbf172a-e9f6-11e4-9a89-90ab4200346a.PNG)](https://gitter.im/chenbachar/HelpApp-Chat)
 
 ***
+
+### Documentation:
+[Idea - doc]()
+[Idea - presentation]()
+[SRS](https://github.com/chenbachar/HelpApp/wiki/SRS)
+[SDS](https://github.com/chenbachar/HelpApp/wiki/SDS)
+***
 ### Pages:
 [Home](https://github.com/chenbachar/HelpApp/wiki)
 

@@ -27,8 +27,8 @@ It is also very effective in terms of time management, as it is available to use
 ***
 
 ### Documentation:
-[Idea - doc]()
-[Idea - presentation]()
+[Idea - doc](https://github.com/chenbachar/HelpApp/blob/master/SDF/mitzvaAPP.docx)
+[Idea - presentation](https://github.com/chenbachar/HelpApp/blob/master/SDF/mitzvaApp.pptx)
 [SRS](https://github.com/chenbachar/HelpApp/wiki/SRS)
 [SDS](https://github.com/chenbachar/HelpApp/wiki/SDS)
 ***

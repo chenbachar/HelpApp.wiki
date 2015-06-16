@@ -50,6 +50,8 @@ It is also very effective in terms of time management, as it is available to use
 
 [User-Manual](https://github.com/chenbachar/HelpApp/wiki/User-Manual)
 
+[Developer Manual](https://github.com/chenbachar/HelpApp/blob/master/README.md)
+
 [Task Board](https://huboard.com/chenbachar/HelpApp/)
 
 [Iter0-ZFR](https://github.com/chenbachar/HelpApp/wiki/Iter0-(ZFR))

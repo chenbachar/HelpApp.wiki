@@ -8,6 +8,8 @@ Also, as we are going to do in every iteration, we will study and prepare for th
 ## Iteration Result
 Result can be found in our distribution: [HelpAPP](http://helpapp-seproject.appspot.com/)
 
+And in our github: [Iteration1-MVP](https://github.com/chenbachar/HelpApp/tree/master/src/versions/Iter1-MVP/helpapp-seproject)
+
 ## Team Cooperation
 
 We had arguments about the UI and what language it should be coded with. But at the end we agreed the best choice will be to use HTML,JS,CSS as client side (with the addition of android feature) and Python as our server side programming language.

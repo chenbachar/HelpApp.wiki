@@ -7,7 +7,9 @@
 
 ## Iteration Result
 Result can be found in our distribution: [HelpAPP](http://helpapp-seproject.appspot.com/)
-And in our github: [src/Iter2](https://github.com/chenbachar/HelpApp/tree/master/src/versions/Iter2/helpapp-seproject)
+
+And in our github: [Iteration2](https://github.com/chenbachar/HelpApp/tree/master/src/versions/Iter2/helpapp-seproject)
+
 
 1. Connection page - created and fully functional.
 2. Google users are now able to connect to our app using google account.

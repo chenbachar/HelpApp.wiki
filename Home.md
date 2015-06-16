@@ -31,7 +31,7 @@ It is also very effective in terms of time management, as it is available to use
 
 [Idea - presentation](https://github.com/chenbachar/HelpApp/blob/master/SDF/mitzvaApp.pptx)
 
-[SRS](https://github.com/chenbachar/HelpApp/wiki/SRS)
+[SRS](https://github.com/chenbachar/HelpApp/blob/master/SDF/SRS.docx)
 
 [SDS](https://github.com/chenbachar/HelpApp/wiki/SDS)
 

@@ -16,6 +16,9 @@ Our application is organized as a non-profit charity with a priority placed on h
 
 It is also very effective in terms of time management, as it is available to use whenever you want and without restrictions, so you can plan your day as you want and volunteer when you have the time, that way you will be able to continue your day normally and contributing to the community and making a charity.
 
+***
+#### Android APP:
+![](https://raw.githubusercontent.com/chenbachar/HelpApp/master/AndroidAPK/HelpAPP_QR.png)
 
 ***
 [![](https://cloud.githubusercontent.com/assets/11423600/7302674/aee44068-e9f3-11e4-923f-483d8ea872c6.PNG)](http://helpapp-seproject.appspot.com/)

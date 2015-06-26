@@ -34,5 +34,6 @@ Great work.
 ## Planning next iteration - Iter4 - Last Iteration.
 
 The next iteration will concentrate on the following:
+
 1. Developing the android app and making sure it notifies the user of new volunteering requests.
 2. Checking everything is working properly (since it is the last iteration).

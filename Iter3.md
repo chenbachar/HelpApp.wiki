@@ -17,6 +17,7 @@ And in our github: [Iteration3](https://github.com/chenbachar/HelpApp/tree/maste
 5. Volunteers can now edit their personal information, thus updating the DB.
 6. Volunteers can now change their status to offline; **will be used later for notifications**
 7. Created a QR code so people can get our android app by scanning it from our repository or website.
+
 **_We were expected to finish the notifications in this iteration but it got complicated, therefore we had to compensate and implement other new features like a scheduled task and more._**
 
 ## Team Cooperation

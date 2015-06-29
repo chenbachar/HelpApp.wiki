@@ -36,3 +36,4 @@ The next iteration will concentrate on the following:
 
 1. Developing the android app and making sure it notifies the user of new volunteering requests.
 2. Checking everything is working properly (since it is the last iteration).
+3. Scheduled task that deletes requests entries from DB every 24 hours.

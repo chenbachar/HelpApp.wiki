@@ -6,6 +6,7 @@ Result can be found in our distribution: [HelpAPP](http://helpapp-seproject.apps
 
 And in our github: [Iteration4](https://github.com/chenbachar/HelpApp/tree/master/src/versions/Iter4/helpapp-seproject)
 
+3. created **crone jobs** (scheduled job) that deletes requests entries from DB every 24 hours.
 ## Team Cooperation
 
 

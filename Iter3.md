@@ -28,7 +28,7 @@ Great work.
 ## Iteration progress
 [Task Board - Iter3](https://huboard.com/chenbachar/HelpApp#/milestones?milestone=%5B%22Iter3%22%5D)
 
-[Issues](https://github.com/chenbachar/HelpApp/issues?q=is%3Aissue+milestone%3AIter3+is%3Aopen)
+[Issues](https://github.com/chenbachar/HelpApp/issues?q=is%3Aissue+milestone%3AIter3+is%3Aclosed)
 
 ## Planning next iteration - Iter4 - Last Iteration.
 

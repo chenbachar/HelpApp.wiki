@@ -12,13 +12,12 @@ And in our github: [Iteration3](https://github.com/chenbachar/HelpApp/tree/maste
 
 1. _Notification got complicated and therefore postponed to the next iteration (Iter4)._
 2. Server is now accepting requests and adds it to the DB.
-3. created **crone jobs** (scheduled job) that deletes requests entries from DB every 24 hours.
-4. Volunteers can now see opened requests depends on where they want to volunteer (area-wise).
-5. Volunteers can now edit their personal information, thus updating the DB.
-6. Volunteers can now change their status to offline; **will be used later for notifications**
-7. Created a QR code so people can get our android app by scanning it from our repository or website.
+3. Volunteers can now see opened requests depends on where they want to volunteer (area-wise).
+4. Volunteers can now edit their personal information, thus updating the DB.
+5. Volunteers can now change their status to offline; **will be used later for notifications**
+6. Created a QR code so people can get our android app by scanning it from our repository or website.
 
-**_We were expected to finish the notifications in this iteration but it got complicated, therefore we had to compensate and implement other new features like a scheduled task and more._**
+**_We were expected to finish the notifications in this iteration but it got complicated, therefore we had to postpone it to the next iteration._**
 
 ## Team Cooperation
 

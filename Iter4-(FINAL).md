@@ -16,6 +16,9 @@ And in our github: [Iteration4](https://github.com/chenbachar/HelpApp/tree/maste
 
 ## Team Cooperation
 
+Previous iteration was hard and took us longer to finish so we were tired from the previous one.
+But we have worked real hard and did our job well. We are happy to announce that our app is fully working and we have reached every goal we put.
+Of course there is always place for improvements but our app is fully functional.
 
 ## Iteration progress
 

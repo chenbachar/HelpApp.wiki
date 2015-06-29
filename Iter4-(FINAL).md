@@ -1,7 +1,7 @@
 ## Iteration Goal
 
 1. Developing the android app and making sure it notifies the user of new volunteering requests.
-2. Checking everything is working properly (since it is the last iteration).
+2. Checking everything is working properly (It is the last iteration).
 3. Scheduled task that deletes requests entries from DB every 24 hours.
 
 ## Iteration Result
@@ -10,7 +10,9 @@ Result can be found in our distribution: [HelpAPP](http://helpapp-seproject.apps
 
 And in our github: [Iteration4](https://github.com/chenbachar/HelpApp/tree/master/src/versions/Iter4/helpapp-seproject)
 
-3. created **crone jobs** (scheduled job) that deletes requests entries from DB every 24 hours.
+1. Android APP is working and running in the background after connecting.
+2. Android APP is now notifies you whenever there are new notifications available near your area.
+3. Created **crone jobs** (scheduled job) that deletes requests entries from DB every 24 hours.
 
 ## Team Cooperation
 

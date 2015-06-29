@@ -4,7 +4,7 @@
 ## Iteration Result
 Result can be found in our distribution: [HelpAPP](http://helpapp-seproject.appspot.com/)
 
-And in our github: [Iteration3](https://github.com/chenbachar/HelpApp/tree/master/src/versions/Iter4/helpapp-seproject)
+And in our github: [Iteration4](https://github.com/chenbachar/HelpApp/tree/master/src/versions/Iter4/helpapp-seproject)
 
 ## Team Cooperation
 

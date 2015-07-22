@@ -44,6 +44,11 @@ It is also very effective in terms of time management, as it is available to use
 
 [Iter2](https://github.com/chenbachar/HelpApp/wiki/Iter2)
 
+[Iter3](https://github.com/chenbachar/HelpApp/wiki/Iter3)
+
+[Iter4-FINAL](https://github.com/chenbachar/HelpApp/wiki/Iter4-(FINAL))
+
+[Project Summary](https://github.com/chenbachar/HelpApp/blob/master/SDF/HelpApp%20Summary%20Project.docx)
 ***
 ### Pages:
 [Home](https://github.com/chenbachar/HelpApp/wiki)
